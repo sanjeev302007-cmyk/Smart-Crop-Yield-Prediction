@@ -198,6 +198,34 @@ The generated feature importance results and visualization are available in the 
 **Category:** Agricultural Forecasting
 
 **Technologies:** Python, Machine Learning, Deep Learning, TensorFlow, Flask
+## Trained Models
+
+This project uses three machine learning models:
+
+1. Linear Regression
+2. Random Forest
+3. Deep Neural Network (DNN)
+
+### Download Random Forest Model
+
+The trained Random Forest model is hosted in GitHub Releases.
+
+[Download Random Forest Model](https://github.com/sanjeev302007-cmyk/Smart-Crop-Yield-Prediction/releases/tag/v1.0.0)
+
+### Model Usage
+
+The Random Forest model can be downloaded from the release page and loaded using Python.
+
+```python
+import pickle
+
+with open("random_forest.pkl", "rb") as file:
+    model = pickle.load(file)
+
+print("Random Forest model loaded successfully!")
+```
+
+**Note:** Download the model before running code that uses it.
 
 ## 📄 License
 
